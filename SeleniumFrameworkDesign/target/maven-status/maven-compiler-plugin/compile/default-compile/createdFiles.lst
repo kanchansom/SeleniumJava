@@ -1,0 +1,7 @@
+codeveritas\abstractcomponents\AbstractComponent.class
+codeveritas\pageobjects\ProductCatalogueFilter.class
+codeveritas\pageobjects\CartPage.class
+codeveritas\pageobjects\ProductCatlogue.class
+codeveritas\pageobjects\CheckOutPage.class
+codeveritas\pageobjects\LandingPage.class
+codeveritas\resources\ExtentReporterNG.class

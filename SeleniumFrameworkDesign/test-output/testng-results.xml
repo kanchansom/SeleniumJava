@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-11T08:53:19 IST" name="Default suite" finished-at="2025-12-11T08:53:32 IST" duration-ms="13828">
+    <groups>
+    </groups>
+    <test started-at="2025-12-11T08:53:19 IST" name="Default test" finished-at="2025-12-11T08:53:32 IST" duration-ms="13828">
+      <class name="codeveritas.test.E2ETestwithPageObject">
+        <test-method signature="e2eTest1()[pri:0, instance:codeveritas.test.E2ETestwithPageObject@2d3379b4]" started-at="2025-12-11T08:53:19 IST" name="e2eTest1" finished-at="2025-12-11T08:53:24 IST" duration-ms="5824" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- e2eTest1 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:codeveritas.test.E2ETestwithPageObject@2d3379b4]" started-at="2025-12-11T08:53:24 IST" name="tearDown" finished-at="2025-12-11T08:53:25 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="e2eTest2()[pri:0, instance:codeveritas.test.E2ETestwithPageObject@2d3379b4]" started-at="2025-12-11T08:53:25 IST" name="e2eTest2" finished-at="2025-12-11T08:53:32 IST" duration-ms="7388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- e2eTest2 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:codeveritas.test.E2ETestwithPageObject@2d3379b4]" started-at="2025-12-11T08:53:32 IST" name="tearDown" finished-at="2025-12-11T08:53:32 IST" duration-ms="205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- codeveritas.test.E2ETestwithPageObject -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
