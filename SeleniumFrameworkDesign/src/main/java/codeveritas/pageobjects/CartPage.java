@@ -35,7 +35,7 @@ public class CartPage extends AbstractComponent {
 	driver.findElement(By.xpath(removeButton1.replace("XXXX", removeProductName))).click();
 
 }
-
+//This method is for clicking checkOutButton
 	public void clickOncheckout() {
 		checkOutButton.click();
 		
